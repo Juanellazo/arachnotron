@@ -58,7 +58,7 @@ python spider_gui.py
 
 Descarga `Arachnotron.exe` desde la sección *Releases* (o desde los artifacts
 del workflow **Build .exe (Windows)** en la pestaña *Actions*). No requiere
-Python instalado: viene con todo embebido, incluidos los datos de ejemplo.
+Python instalado: viene, en teoría, con todo incluido, con los datos de ejemplo.
 
 Para compilarlo tú mismo (en Windows):
 
