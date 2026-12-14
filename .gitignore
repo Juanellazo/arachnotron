@@ -11,6 +11,8 @@ dist/
 
 # Artefactos locales
 test figure.png
+BITACORA.md
+referencias.xlsx
 
 # SO
 .DS_Store
