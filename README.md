@@ -13,7 +13,7 @@ el diagrama se recalcula al instante.
 ## Diagrama Spider (REE normalizadas a condrita)
 
 `spider_gui.py` — diagrama spider de tierras raras (La–Lu, normalización
-Rock/Condrítica, eje logarítmico).
+Rock/Condríta, eje logarítmico).
 
 Características:
 
