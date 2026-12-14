@@ -3,6 +3,11 @@
 Suite de interfaces gráficas para **diagramas geoquímicos** (Elementos mayores, menores y trazas),
 construida con **PySide6** y **matplotlib**.
 
+Este proyecto nació en una clase de yacimientos minerales en donde se les pidio a los estudiantes
+generar código para graficar, y pues al profe le salió mejor.
+El código de esas clases fue mejorado y se le agregó una interfaz gráfica.
+
+
 La base de datos se introduce o modifica directamente en una tabla editable
 dentro del programa, o se carga desde un archivo (Excel, CSV, JSON o texto);
 el diagrama se recalcula al instante.
