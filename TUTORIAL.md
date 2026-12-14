@@ -1,18 +1,17 @@
 # Tutorial de Arachnotron
 
-Guía paso a paso para usar el programa, pensada para quien no se maneja
-tanto en la computadora. No necesitas saber programar ni instalar nada
-en Windows.
+Guía paso a paso para usar el programa, pensada para quien no es muy versado
+en la computadora. No necesitas saber programar ni instalar nada en Windows.
 
 ---
 
 ## 1. ¿Qué es Arachnotron?
 
-Arachnotron es un programa que dibuja **diagramas spider**: gráficas de
+Arachnotron es un programa que dibuja **diagramas spider o aragnigramas**: gráficas de
 tierras raras (los elementos Lantánidos, del Lantano Lutecio) muy usadas
 en geología para comparar la composición de las rocas.
 
-La idea es sencilla:
+Usar el programa es bastante sencillo:
 
 1. Escribes (o abres) los datos químico de tus muestras en una **tabla**.
 2. El programa calcula y dibuja la gráfica **automáticamente**.

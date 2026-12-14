@@ -7,6 +7,7 @@ La base de datos se introduce o modifica directamente en una tabla editable
 dentro del programa, o se carga desde un archivo (Excel, CSV, JSON o texto);
 el diagrama se recalcula al instante.
 
+
 ![Vista previa de la GUI](img/vista_previa_gui.png)
 
 ## Diagrama Spider (REE normalizadas a condrita)
@@ -21,9 +22,10 @@ Características:
 - **Desacer / Rehacer** (50 pasos) y **agrupar/desagrupar** filas por grupo.
 - **Diálogo de estilo**: tipo y color de línea, marcadores y tamaños
   (o automáticos por grupo).
-- **12 bases de normalización** incluidas (Boynton 1984 por defecto;
-  Sun & McDonough, McDonough & Sun, Anders & Grevesse, Lodders, Pourmand,
-  Barrat, Evensen, Wakita, Haskin, Taylor & McLennan ×2, Korotev).
+- **12 bases de normalización** incluidas (Boynton 1984 por defecto; McDonough and Sun (1995),
+  Anders and Grevesse (1989), Anders and Grevesse (1989), Lodders et al. (2009), Purmand et al. (2012)
+  Barrat et al. (2012), Evensen et al. (1978), Wakita et al. (1971), Haskin et al. (1968), Taylor and McLennan (2009), Taylor and McLennan (1985) y Korotev (1996)).
+
 - **Una línea media por grupo**, con leyenda.
 - **Exportación a PNG** a 300 dpi.
 
@@ -41,7 +43,7 @@ Características:
 Un archivo de ejemplo (`data/muestras_trazas.xlsx`) se carga automáticamente
 al abrir el programa.
 
-**Nuevo:** guía paso a paso para principiantes en [TUTORIAL.md](TUTORIAL.md).
+**Manual de Usuario:** guía paso a paso para principiantes en [TUTORIAL.md](TUTORIAL.md).
 
 ## Uso desde el código fuente
 
@@ -87,11 +89,10 @@ encuentra, usa la copia embebida.
 └── .github/workflows/         compilación del .exe en Windows (Actions)
 ```
 
-## Hoja de ruta
-
-Más diagramas con la misma plantilla: TAS, AFM, ACNK, Harker y Saccani.
-
 ## Licencia y créditos
 
 MIT — basado en *Diagrama Spider.py* de JMHC (abr 2025).
+Responsable: Juan Manuel Hernandez Cazares
+Departamento de Geología.
+Universidad de Sonora.
 Contacto: juan.hernandez@unison.mx
