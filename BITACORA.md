@@ -163,3 +163,24 @@ reescribe fácil).
   título en dos líneas, `ax.set_title(f"Diagrama Spider\nnormalizado a
   {ref_name}")`. Verificado offscreen con la referencia larga: bbox del
   título dentro del canvas y vision revisó GUI + export PNG sin cortes.
+
+## 8. Publicación en GitHub y .exe (2026-12-13)
+
+- Esta carpeta ES la raíz del repo git (`main`, commit inicial 0f9b0b7):
+  README (español, con capturas en `img/`), LICENSE MIT, `.gitignore`,
+  `requirements.txt`, datos de ejemplo en `data/`, spec `Arachnotron.spec`
+  (onefile, windowed, datos embebidos), `build_exe.bat` / `build_exe.sh`
+  y workflow `.github/workflows/build-exe.yml` (runner windows-latest,
+  se dispara a mano o con tag `v*`).
+- Rutas del script repathed: `APP_DIR` congelado-aware (`sys.frozen` →
+  carpeta del ejecutable; si no → carpeta del script) y `datos_iniciales()`
+  que busca `data/muestras_trazas.xlsx` junto al programa o dentro de
+  `_MEIPASS`. Ya no hay rutas `/home/dayli/...` hardcodeadas.
+- PyInstaller 6.22.3 (en docto_env): build Linux onefile 185 MB, smoke
+  test offscreen del binario (arranca, evento Qt vivo, `data/` embebida
+  dentro de `_MEI*`). Build Windows con `build_exe.bat` en la laptop del
+  usuario (Win 11, carpeta Shared_Win sincronizada en tiempo real):
+  `dist/Arachnotron.exe` PE32+ x64 GUI, 87.5 MB — **verificado por el
+  usuario: corre bien**.
+- Pendiente: `gh auth login` (gh instalado, sin auth) → crear repo y
+  push; opcional tag `v1.0.0` para que Actions compile el .exe.
