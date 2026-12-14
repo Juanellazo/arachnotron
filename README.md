@@ -41,6 +41,8 @@ Características:
 Un archivo de ejemplo (`data/muestras_trazas.xlsx`) se carga automáticamente
 al abrir el programa.
 
+**Nuevo:** guía paso a paso para principiantes en [TUTORIAL.md](TUTORIAL.md).
+
 ## Uso desde el código fuente
 
 Requiere Python 3.10+ :
