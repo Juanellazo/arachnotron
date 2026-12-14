@@ -1,7 +1,7 @@
 # Arachnotron
 
-Suite de interfaces gráficas para **diagramas geoquímicos** (trazas de tierras
-raras y elementos mayores), construida con **PySide6** y **matplotlib**.
+Suite de interfaces gráficas para **diagramas geoquímicos** (Elementos mayores, menores y trazas),
+construida con **PySide6** y **matplotlib**.
 
 La base de datos se introduce o modifica directamente en una tabla editable
 dentro del programa, o se carga desde un archivo (Excel, CSV, JSON o texto);
@@ -75,7 +75,7 @@ pyinstaller Arachnotron.spec --noconfirm
 
 El resultado queda en `dist\Arachnotron.exe`. El .exe busca los datos de
 ejemplo en `data\muestras_trazas.xlsx` (junto al ejecutable) y, si no los
-encuentra, usa la copia embebida.
+encuentra, usa la copia incluida.
 
 ## Estructura del repositorio
 
