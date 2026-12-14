@@ -9,8 +9,7 @@ con las computadoras. No necesitas saber programar ni instalar nada en Windows.
 
 Arachnotron es un programa que dibuja **diagramas spider o aragnigramas**: gráficas de
 tierras raras (los elementos Lantánidos, del Lantano Lutecio) muy usadas
-en geología para comparar la composición de las rocas. El proyecto nacio en una clase de yacimientos minerales
-en donde se les pidio a los estudiantes generar código para graficar, y pues al profe le salió mejor.
+en geología para comparar la composición de las rocas.
 
 Usar el programa es bastante sencillo:
 
