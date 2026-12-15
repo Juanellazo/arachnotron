@@ -1,6 +1,6 @@
 # Arachnotron
 
-Suite de interfaces gráficas para **diagramas geoquímicos** (Elementos mayores, menores y trazas),
+Interfaz gráfica para generar **diagramas geoquímicos tipo aracnigrámas** (Elementos mayores, menores y trazas),
 construida con **PySide6** y **matplotlib**.
 
 Este proyecto nació en una clase de yacimientos minerales en donde se les pidio a los estudiantes
